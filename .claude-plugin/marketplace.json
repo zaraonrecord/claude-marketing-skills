@@ -2,8 +2,7 @@
   "name": "marketing-prompt-hub",
   "description": "Free Claude Skills for marketers from Marketing Prompt Hub.",
   "owner": {
-    "name": "Marketing Prompt Hub",
-    "url": "https://marketingprompthub.com"
+    "name": "Marketing Prompt Hub"
   },
   "plugins": [
     {

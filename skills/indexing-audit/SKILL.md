@@ -12,7 +12,7 @@ description: Works out why a site's pages aren't showing in Google using its Sea
 ## Steps
 1. **Where impressions come from.** Split them by page. A site where one page has nearly all the impressions, for queries that don't match it, has a relevance problem, not an indexing one.
 2. **Indexing reasons.** For each reason in the report, list example URLs and sort them into buckets:
-   - Files that shouldn't be indexed (raw downloads, text files, admin pages). Fix: a noindex header or block them.
+   - Files that shouldn't be indexed (raw files, text files, admin pages). Fix: a noindex header or block them.
    - Duplicates (`/page` and `/page.html`, trailing slashes, http/https, www). Fix: one canonical URL everywhere, and redirects.
    - Thin or near-duplicate pages (several posts answering the same question). Fix: merge, or make them clearly different.
    - Real pages Google just hasn't kept yet. Fix: links to them from strong pages, then request indexing.

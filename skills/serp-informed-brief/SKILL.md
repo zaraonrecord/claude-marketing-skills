@@ -40,7 +40,7 @@ The "0/N" line is often the most strategically interesting, it's the white space
 
 ### 4. Expertise signals required
 
-What the writer needs to demonstrate to credibly compete at this query. First-person experience? Original screenshots? A named example? Linked downloadable assets? Be specific.
+What the writer needs to demonstrate to credibly compete at this query. First-person experience? Original screenshots? A named example? Linked templates or checklists? Be specific.
 
 ### 5. Format conventions
 

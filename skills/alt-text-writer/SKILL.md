@@ -30,4 +30,4 @@ Leave alone:
 - Read each post once, write every alt text for it in one pass, then update it once.
 - Keep everything else in the post exactly as it was.
 - Report a table at the end: post, images fixed, images skipped and why.
-- If the cms-guardrails Skill is installed, follow it: change list first, write only after "approved".
+- If the cms-guardrails Skill is in use, follow it: change list first, write only after "approved".

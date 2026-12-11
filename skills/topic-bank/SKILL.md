@@ -6,7 +6,7 @@ description: Builds and maintains a bank of blog or content topics that are chec
 # Topic bank
 
 ## Inputs
-- A list of everything already published: titles and URLs, or a sitemap.
+- A list of everything already published: titles and page paths, or a sitemap.
 - The audience and what the site sells or stands for.
 - Optional: Search Console queries, keyword research, customer questions.
 
@@ -22,7 +22,7 @@ description: Builds and maintains a bank of blog or content topics that are chec
 4. Mix: practical how-tos, opinion, comparisons and updates. Don't fill the bank with one format.
 
 ## Keeping the bank healthy
-- Keep `TOPICS.md` in order: next up at the top, used topics moved to a "Published" section with the date and URL.
+- Keep the topics file in order: next up at the top, used topics moved to a "Published" section with the date and page path.
 - When fewer than six topics are left, say so loudly. A schedule that silently runs out is worse than no schedule.
 - Every quarter, check published topics for anything now out of date and add a refresh topic.
 

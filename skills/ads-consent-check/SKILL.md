@@ -9,7 +9,7 @@ This is a practical checklist, not legal advice. Say so once, and suggest the us
 
 ## Check the banner
 - "Reject" or "No" is as easy as "Accept": same layer, same size, same prominence.
-- Nothing non-essential (ads, analytics, pixels) loads before the visitor chooses. Check this in the page's network requests, not just the settings.
+- Nothing non-essential (ads, analytics, pixels) loads before the visitor chooses. Check this in the page's network requests, not just the banner options.
 - The choice is remembered, and there's a way to change it later (a footer link works).
 - Pre-ticked boxes don't count as consent.
 

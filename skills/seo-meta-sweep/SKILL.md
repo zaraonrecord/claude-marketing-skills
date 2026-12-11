@@ -30,5 +30,5 @@ description: Rewrites SEO titles and meta descriptions across a site in batches,
 
 ## Working
 - Batches of 20 to 50. Show a table: URL, old title, new title, old description, new description, character counts.
-- Write nothing until the user approves the batch. If cms-guardrails is installed, follow it.
+- Write nothing until the user approves the batch. If cms-guardrails is in use, follow it.
 - Changes take a few days to weeks to show in search. Don't promise a timeline.

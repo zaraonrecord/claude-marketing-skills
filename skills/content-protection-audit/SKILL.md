@@ -25,7 +25,7 @@ Draft headers in the host's format. Build the Content-Security-Policy from the c
 
 ```
 Strict-Transport-Security: max-age=31536000; includeSubDomains
-Content-Security-Policy: default-src 'self'; script-src 'self' [analytics host]; style-src 'self' [fonts css host]; font-src 'self' [fonts host]; img-src 'self' data: https:; connect-src 'self' [api, form, analytics hosts]; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
+Content-Security-Policy: default-src 'self'; script-src 'self' [analytics host]; style-src 'self' [fonts css host]; font-src 'self' [fonts host]; img-src 'self' data: [image hosts]; connect-src 'self' [api, form, analytics hosts]; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
 X-Content-Type-Options: nosniff
 X-Frame-Options: DENY
 Referrer-Policy: strict-origin-when-cross-origin
@@ -41,8 +41,8 @@ Google-Extended does not affect Google Search or AI Overviews; blocking it only 
 
 ## Step 4: the text and data mining opt-out (EU)
 In the EU, Article 4(3) of the DSM Directive lets rights holders reserve text and data mining in a machine-readable way. Add both:
-- `/.well-known/tdmrep.json`: `[{"location": "/*", "tdm-reservation": 1, "tdm-policy": "https://SITE/terms#ai"}]`
-- Response headers `tdm-reservation: 1` and `tdm-policy: https://SITE/terms#ai`
+- `/.well-known/tdmrep.json`: `[{"location": "/*", "tdm-reservation": 1, "tdm-policy": "[full address of your terms page, AI section]"}]`
+- Response headers `tdm-reservation: 1` and `tdm-policy: [full address of your terms page, AI section]`
 Say plainly this is a legal signal, not a technical barrier, and that the owner should check with a lawyer if they plan to enforce it.
 
 ## Step 5: say it in words

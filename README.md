@@ -8,23 +8,9 @@ From [Marketing Prompt Hub](https://marketingprompthub.com/). Free under CC BY 4
 
 Most marketing Skills help Claude write more. These mostly stop it doing damage: they refuse to invent numbers or quotes, keep everything as a draft until a human approves, and check claims, consent banners, reviews and AI scraping before something goes live. The rest cover the everyday jobs (brand voice, competitor teardowns, SEO briefs, email sequences, performance readouts) with the same rules built in.
 
-## Install
+## Get the Skills
 
-**Claude.ai or the desktop app**
-1. Download the zip for the Skill you want from the [latest release](https://github.com/zaraonrecord/claude-marketing-skills/releases/latest) (or `all-skills.zip` for every one).
-2. Make sure code execution is on under Settings, Capabilities.
-3. Go to Customize (or Plugins), then Skills, click **+**, choose **Create skill**, then **Upload a skill**, and pick the zip.
-
-**Claude Code, as a plugin (all 24 at once)**
-```
-/plugin marketplace add zaraonrecord/claude-marketing-skills
-/plugin install mph-marketing-skills@marketing-prompt-hub
-```
-
-**Claude Code, one Skill at a time**
-Unzip the Skill from the [latest release](https://github.com/zaraonrecord/claude-marketing-skills/releases/latest) and put its folder in `~/.claude/skills/` (for you) or `.claude/skills/` in a project (for everyone on it).
-
-Anthropic's own guides: [using Skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [Skills in Claude Code](https://code.claude.com/docs/en/skills).
+Step by step instructions for Claude.ai, the desktop app and Claude Code are on the [Marketing Prompt Hub Skills page](https://marketingprompthub.com/skills/).
 
 Some Skills come with a fill-in file (a style guide, an offer file, a watchlist). Fill it in before you rely on the Skill. Until you do, the Skill will ask you for what it needs instead of guessing.
 
@@ -42,7 +28,7 @@ Some Skills come with a fill-in file (a style guide, an offer file, a watchlist)
 | [case-study-writer](skills/case-study-writer/) | Turns project notes into a short, honest case study with real numbers only |
 
 ### SEO
-Which to install first, and how to use them in Claude Code: [the best Claude SEO Skills](https://marketingprompthub.com/blog/claude-skills-for-seo).
+Which to start with, and how to use them in Claude Code: [the best Claude SEO Skills](https://marketingprompthub.com/blog/claude-skills-for-seo).
 
 | Skill | What it does |
 |---|---|
@@ -89,7 +75,7 @@ Want to know when a Skill earns its place and when a plain prompt is enough? [Cl
 
 ## Examples
 
-Once a Skill is installed, ask for the job in plain words and Claude picks the Skill up:
+Once a Skill is added, ask for the job in plain words and Claude picks the Skill up:
 
 1. "Here are three of our newsletters. Build me a voice and tone guide I can hand to a freelancer." (voice-tone-extractor)
 2. "Tear down these four competitors' pricing pages and tell me where we're positioned wrong. Don't invent numbers." (competitive-landscape-teardown)
