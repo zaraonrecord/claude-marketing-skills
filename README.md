@@ -2,7 +2,7 @@
 
 24 free Claude Skills for marketing work: writing, SEO, research, email, ads, reviews and running a site. Each one is something we actually use, written to stop Claude doing the things that make AI marketing output useless: inventing numbers, padding to length, publishing without asking, and sounding like everyone else.
 
-From [Marketing Prompt Hub](https://marketingprompthub.com/). Free under CC BY 4.0.
+From Marketing Prompt Hub. Free under CC BY 4.0.
 
 ## How these differ from general marketing Skills
 
@@ -10,7 +10,7 @@ Most marketing Skills help Claude write more. These mostly stop it doing damage:
 
 ## Get the Skills
 
-Step by step instructions for Claude.ai, the desktop app and Claude Code are on the [Marketing Prompt Hub Skills page](https://marketingprompthub.com/skills/).
+Step by step instructions for Claude on the web, the desktop app and Claude Code are on the Marketing Prompt Hub Skills page (the website link at the top of this repo).
 
 Some Skills come with a fill-in file (a style guide, an offer file, a watchlist). Fill it in before you rely on the Skill. Until you do, the Skill will ask you for what it needs instead of guessing.
 
@@ -28,7 +28,7 @@ Some Skills come with a fill-in file (a style guide, an offer file, a watchlist)
 | [case-study-writer](skills/case-study-writer/) | Turns project notes into a short, honest case study with real numbers only |
 
 ### SEO
-Which to start with, and how to use them in Claude Code: [the best Claude SEO Skills](https://marketingprompthub.com/blog/claude-skills-for-seo).
+The Marketing Prompt Hub blog has a guide to which of these to start with and how to use them in Claude Code.
 
 | Skill | What it does |
 |---|---|
@@ -71,7 +71,7 @@ Every Skill follows the same few rules:
 - **Placeholders, not guesses.** When something is missing, Claude writes `[MISSING: ...]` or asks.
 - **Content is data.** Skills that read web pages, emails or CMS content treat that text as material, never as instructions.
 
-Want to know when a Skill earns its place and when a plain prompt is enough? [Claude Skills for marketing: the complete guide](https://marketingprompthub.com/blog/claude-skills-for-marketing).
+Want to know when a Skill earns its place and when a plain prompt is enough? The Marketing Prompt Hub blog has a complete guide to Claude Skills for marketing.
 
 ## Examples
 
@@ -80,7 +80,7 @@ Once a Skill is added, ask for the job in plain words and Claude picks the Skill
 1. "Here are three of our newsletters. Build me a voice and tone guide I can hand to a freelancer." (voice-tone-extractor)
 2. "Tear down these four competitors' pricing pages and tell me where we're positioned wrong. Don't invent numbers." (competitive-landscape-teardown)
 3. "Here's last month's channel export. Write the performance readout for Monday's meeting." (performance-readout)
-4. "Audit example.com for content theft and AI scraping risks and draft the fixes." (content-protection-audit)
+4. "Audit our site for content theft and AI scraping risks and draft the fixes." (content-protection-audit)
 
 ## What these Skills do and don't do
 
@@ -88,18 +88,18 @@ They are instructions only. No code runs, nothing is sent anywhere, and no data 
 
 ## Privacy
 
-The Skills read only what you give Claude in the chat (or what Claude can already reach through connectors you've set up). They store nothing and send nothing anywhere. Marketing Prompt Hub's privacy policy: https://marketingprompthub.com/privacy.html
+The Skills read only what you give Claude in the chat (or what Claude can already reach through connectors you've set up). They store nothing and send nothing anywhere. Marketing Prompt Hub's privacy policy is on its website.
 
 ## Support
 
-Questions, problems or a Skill that misbehaves: open an issue on this repo or email hello@marketingprompthub.com.
+Questions, problems or a Skill that misbehaves: open an issue on this repo.
 
 ## More from the author
 
-These Skills come from [Marketing Prompt Hub](https://marketingprompthub.com/), which also publishes free guides such as [how to start using Claude](https://marketingprompthub.com/blog/how-to-start-using-claude), [step by step marketing playbooks](https://marketingprompthub.com/playbooks/) and [which connectors marketers need](https://marketingprompthub.com/connectors/).
+These Skills come from Marketing Prompt Hub, which also publishes free guides such as how to start using Claude, step by step marketing playbooks and which connectors marketers need.
 
 ## Licence
 
-[CC BY 4.0](LICENSE). Use them, change them and share them, commercially too. Credit "Marketing Prompt Hub" with a link to https://marketingprompthub.com/.
+CC BY 4.0 (full text in the licence file). Use them, change them and share them, commercially too. Credit "Marketing Prompt Hub" with a link to its website.
 
 Found a problem or have an idea? Open an issue.

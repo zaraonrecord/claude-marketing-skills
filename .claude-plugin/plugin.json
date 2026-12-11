@@ -1,14 +1,11 @@
 {
   "name": "mph-marketing-skills",
   "displayName": "Marketing Prompt Hub Skills",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "24 free marketing Skills built on guard rails: never invent numbers, drafts only until you approve, claims, slop, consent and review checks, site protection, plus brand voice, competitive, SEO, email and reporting. From Marketing Prompt Hub.",
   "author": {
-    "name": "Marketing Prompt Hub",
-    "url": "https://marketingprompthub.com"
+    "name": "Marketing Prompt Hub"
   },
-  "homepage": "https://marketingprompthub.com/skills/",
-  "repository": "https://github.com/zaraonrecord/claude-marketing-skills",
   "license": "CC-BY-4.0",
   "keywords": [
     "marketing",
